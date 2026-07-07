@@ -1,0 +1,1 @@
+# REC_SMP_operational_synergies
